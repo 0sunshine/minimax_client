@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for MiniMax Music Workbench",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "store:default",
+    "dialog:default",
+    "shell:allow-open"
+  ]
+}
